@@ -1,0 +1,14 @@
+C:\Users\tugce\source\repos\Bil567\Bil567\bin\Debug\net6.0\Bil567.exe
+C:\Users\tugce\source\repos\Bil567\Bil567\bin\Debug\net6.0\Bil567.deps.json
+C:\Users\tugce\source\repos\Bil567\Bil567\bin\Debug\net6.0\Bil567.runtimeconfig.json
+C:\Users\tugce\source\repos\Bil567\Bil567\bin\Debug\net6.0\Bil567.dll
+C:\Users\tugce\source\repos\Bil567\Bil567\bin\Debug\net6.0\Bil567.pdb
+C:\Users\tugce\source\repos\Bil567\Bil567\obj\Debug\net6.0\Bil567.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tugce\source\repos\Bil567\Bil567\obj\Debug\net6.0\Bil567.AssemblyInfoInputs.cache
+C:\Users\tugce\source\repos\Bil567\Bil567\obj\Debug\net6.0\Bil567.AssemblyInfo.cs
+C:\Users\tugce\source\repos\Bil567\Bil567\obj\Debug\net6.0\Bil567.csproj.CoreCompileInputs.cache
+C:\Users\tugce\source\repos\Bil567\Bil567\obj\Debug\net6.0\Bil567.dll
+C:\Users\tugce\source\repos\Bil567\Bil567\obj\Debug\net6.0\refint\Bil567.dll
+C:\Users\tugce\source\repos\Bil567\Bil567\obj\Debug\net6.0\Bil567.pdb
+C:\Users\tugce\source\repos\Bil567\Bil567\obj\Debug\net6.0\Bil567.genruntimeconfig.cache
+C:\Users\tugce\source\repos\Bil567\Bil567\obj\Debug\net6.0\ref\Bil567.dll
